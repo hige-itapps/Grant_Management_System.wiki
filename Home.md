@@ -1,4 +1,4 @@
-# Welcome to the Grant Management System Documentation Homepage!
+Welcome to the Grant Management System Documentation Homepage!
 
 - [Server Setup](Server-Setup)
 - [Interacting with the Website](Interacting-With-The-Website)

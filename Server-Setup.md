@@ -1,4 +1,3 @@
-# Server Setup
  1. [Set Up The LAMP Stack](#1-set-up-the-lamp-stack)
  2. [Configure Apache](#2-configure-apache)
  3. [Configure MySQL](#3-configure-mysql)

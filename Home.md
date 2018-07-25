@@ -1,6 +1,6 @@
 # Welcome to the Grant_Management_System Documentation Homepage!
 
-- [Server Setup](Server_Setup.md)
+- [Server Setup](Server_Setup)
 - [Interacting with the Website](Interacting_With_The_Website.md)
 - [Manipulating the Database](Manipulating_The_Database.md)
 - [External Dependencies](External_Dependencies.md)

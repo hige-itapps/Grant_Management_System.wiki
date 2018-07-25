@@ -9,7 +9,7 @@ Despite this project containing many important web files, **the core of the syst
 
 This documentation specifically describes the MySQL structure of the database, and how to create, remove, update, and delete records (known as *CRUD* operations) for every table with specific examples. This documentation assumes that you will be using the MySQL Workbench application to connect to the database, and that you have all CRUD permissions enabled for your account.
 
-## Getting Started
+# Getting Started
 In order to do anything at all, you first need to open up your connection to the database. Open the MySQL Workbench application, then look to your “MySQL Connections” tab. If you have not done so already, create a connection to the database using the hostname, port number, and other configuration options specified by the administrator. Double click on the connection to open it.
 ![Typical view after opening up the MySQL Workbench application. Click on a database connection to open it.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Home.PNG)
 
@@ -21,7 +21,7 @@ Now that you have a connection into the database, direct your attention to the l
 
 Doing this will result in a list of all the records within the table you chose (up to the specified limit, if any).
 
-## Table Definitions
+# Table Definitions
 At the time of writing, there are 10 tables in the database. These are listed below, each one with a bullet-point list of every field it has. Some tables have fields which are *foreign keys* on other table’s fields, meaning they depend on them; if you wish to remove the record the foreign key refers to, you must either change the foreign key or delete the associated record first. Fields followed by 'PK' are the primary keys for their tables.
 
 **1. administrators** – Holds information about the system’s administrators, mainly Jon and/or Dr. Metro-Roland. These users not only have the ability to modify the permissions of all other staff members, they also inherit all of their permissions within the program. For example, if the application approver can approve or deny applications, then so can the admin. NOTE- for this reason, to eliminate redundancy and possible future errors, please do not assign a user to both this category and another.	
@@ -102,7 +102,7 @@ At the time of writing, there are 10 tables in the database. These are listed be
  -	**ApplicationID [INT(11)] PK** – *Foreign key* on the associated application’s ID from the applications table.
  -	**Note [TEXT]** – The full note's text.
  
-## Creating Records
+# Creating Records
 The MySQL Workbench app’s GUI makes it easy to perform any basic CRUD actions. To create a record, start by loading up the table of your choice. Scroll to the bottom of the table where you will find a blank line. Simply type in your data to be added into each corresponding box. Finally, click off the input box, find the ‘Apply’ button down and to the right, and confirm your additions. 
 
 If your query fails, it is likely that the data is of an incorrect format, or that there is a foreign key that doesn’t exist yet. Check the table definitions above for additional information.
@@ -125,7 +125,7 @@ So for example, to insert a new administrator, you can run:
 INSERT INTO administrators(BroncoNetID, Name) VALUES('bpx4132', 'Barry Johnson')
 ```
  
-## Retrieving Records
+# Retrieving Records
 Most of the time, you just need to see all the records within a table- this is covered in the ‘Getting Started’ section earlier. However, there may be an occasion where you need to find a specific record within an extensive list of other records. 
 
 Here are a few examples of more advanced select queries you can run to find specific records.
@@ -160,7 +160,7 @@ SELECT ID FROM hige.applications WHERE Applicant = 'abc1234'
 SELECT * FROM hige.applications WHERE Date = '2018-04-25'
 ```
 
-## Updating Records
+# Updating Records
 Editing records through the MySQL app GUI is straightforward. Simply follow the steps you would take to create a new record, but instead of clicking on the empty box, click on the box of the record you wish to modify. Then, simply click ‘Apply’ and then confirm.
 
 Here are a few examples of some advanced update queries you can run on the database.
@@ -185,7 +185,7 @@ UPDATE applications SET DepartmentChairSignature = 'Barry Johnson' WHERE ID = 16
 UPDATE applications SET OnHold = 1, Approved = NULL WHERE ID = 164
 ```
 
-## Deleting Records
+# Deleting Records
 Deleting records through the MySQL app GUI is also straightforward. Simply right click on the row you want to delete, select “Delete Row(s)”, then click ‘Apply’ and then confirm.
 
 Here are a few examples of some advanced deletion queries you can run on the database. NOTE- you may want to backup the database before running any custom delete queries just in case any important records are lost! Generally, we don’t recommend deleting records from the database; it may be better to just leave them there unless necessary.

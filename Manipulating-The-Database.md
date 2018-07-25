@@ -107,6 +107,12 @@ The MySQL Workbench app’s GUI makes it easy to perform any basic CRUD actions.
 
 If your query fails, it is likely that the data is of an incorrect format, or that there is a foreign key that doesn’t exist yet. Check the table definitions above for additional information.
 
+![A blank input box is selected at the bottom of a table.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Create%201.png)
+
+![The input box is now filled with new data, so you can now click the 'Apply' option.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Create%202.png)
+
+![You can now confirm and run the query.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Create%203.png)
+
 If you find that you would like to run a more complex insertion query, you can always type one in the query box near the top of the page (in the picture above, it is shown under a tab called ‘administrators’). Once you’ve completed your query, simply click the lightning bolt button to execute it. By default, this query will be a SELECT * query which you can use to refresh the table whenever a change is made.
 
 The standard syntax for an insert statement is:

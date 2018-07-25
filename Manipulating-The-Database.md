@@ -17,6 +17,8 @@ In order to do anything at all, you first need to open up your connection to the
 
 Now that you have a connection into the database, direct your attention to the leftmost panel of the screen. You should see a ‘Schemas’ tab, with a schema titled ‘hige’. This is where you will do all of your work. Expand this schema, and you will see more options. Expand the ‘Tables’ option- this is where all the tables in the database are stored. The easiest way to access any table is to right click on it and select the “Select Rows” option (which may have an optional ‘Limit’ attached).
 
+![Right click on a table to see available options.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Tables.PNG)
+
 Doing this will result in a list of all the records within the table you chose (up to the specified limit, if any).
 
 ## Table Definitions

@@ -13,6 +13,8 @@ This documentation specifically describes the MySQL structure of the database, a
 In order to do anything at all, you first need to open up your connection to the database. Open the MySQL Workbench application, then look to your “MySQL Connections” tab. If you have not done so already, create a connection to the database using the hostname, port number, and other configuration options specified by the administrator. Double click on the connection to open it.
 ![Typical view after opening up the MySQL Workbench application. Click on a database connection to open it.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Home.PNG)
 
+![There is nothing notable to see immediately upon opening the database connection.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Blank.PNG)
+
 Now that you have a connection into the database, direct your attention to the leftmost panel of the screen. You should see a ‘Schemas’ tab, with a schema titled ‘hige’. This is where you will do all of your work. Expand this schema, and you will see more options. Expand the ‘Tables’ option- this is where all the tables in the database are stored. The easiest way to access any table is to right click on it and select the “Select Rows” option (which may have an optional ‘Limit’ attached).
 
 Doing this will result in a list of all the records within the table you chose (up to the specified limit, if any).

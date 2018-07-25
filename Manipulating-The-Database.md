@@ -11,13 +11,13 @@ This documentation specifically describes the MySQL structure of the database, a
 
 # Getting Started
 In order to do anything at all, you first need to open up your connection to the database. Open the MySQL Workbench application, then look to your “MySQL Connections” tab. If you have not done so already, create a connection to the database using the hostname, port number, and other configuration options specified by the administrator. Double click on the connection to open it.
-![Typical view after opening up the MySQL Workbench application. Click on a database connection to open it.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Home.PNG)
+![Typical view after opening up the MySQL Workbench application. Click on a database connection to open it.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/manipulating_the_database/Workbench%20Home.PNG)
 
-![There is nothing notable to see immediately upon opening the database connection.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Blank.PNG)
+![There is nothing notable to see immediately upon opening the database connection.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/manipulating_the_database/Workbench%20Blank.PNG)
 
 Now that you have a connection into the database, direct your attention to the leftmost panel of the screen. You should see a ‘Schemas’ tab, with a schema titled ‘hige’. This is where you will do all of your work. Expand this schema, and you will see more options. Expand the ‘Tables’ option- this is where all the tables in the database are stored. The easiest way to access any table is to right click on it and select the “Select Rows” option (which may have an optional ‘Limit’ attached).
 
-![Right click on a table to see available options.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Tables.png)
+![Right click on a table to see available options.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/manipulating_the_database/Workbench%20Tables.png)
 
 Doing this will result in a list of all the records within the table you chose (up to the specified limit, if any).
 
@@ -107,11 +107,11 @@ The MySQL Workbench app’s GUI makes it easy to perform any basic CRUD actions.
 
 If your query fails, it is likely that the data is of an incorrect format, or that there is a foreign key that doesn’t exist yet. Check the table definitions above for additional information.
 
-![A blank input box is selected at the bottom of a table.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Create%201.png)
+![A blank input box is selected at the bottom of a table.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/manipulating_the_database/Workbench%20Create%201.png)
 
-![The input box is now filled with new data, so you can now click the 'Apply' option.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Create%202.png)
+![The input box is now filled with new data, so you can now click the 'Apply' option.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/manipulating_the_database/Workbench%20Create%202.png)
 
-![You can now confirm and run the query.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/Workbench%20Create%203.png)
+![You can now confirm and run the query.](https://github.com/skison/Grant_Management_System/blob/master/wiki_images/manipulating_the_database/Workbench%20Create%203.png)
 
 If you find that you would like to run a more complex insertion query, you can always type one in the query box near the top of the page (in the picture above, it is shown under a tab called ‘administrators’). Once you’ve completed your query, simply click the lightning bolt button to execute it. By default, this query will be a SELECT * query which you can use to refresh the table whenever a change is made.
 

@@ -1,4 +1,4 @@
-This project includes a number of dependencies on other projects; some of these are simply links to various scripts, whereas others are static libraries included in the project.
+This project includes a number of dependencies on other programs; some of these are simply links to various scripts, whereas others are static libraries included in the project.
 
 # Linked Dependencies
 These dependencies are linked to from a static html file included in the header content of each page.

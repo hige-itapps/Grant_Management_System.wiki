@@ -1,5 +1,8 @@
 This document exists to help explain the usage of this website for new users. It describes the various 'roles' of the site, from applicants to admins. It is assumed that you have already logged in and are on the homepage.
 
+# All Users
+Everyone should be able to access the homepage without any issues. From here, you will be presented with a list of links to various pages based on your permissions. 
+
 # Applicants
 ## New Applicants
 If it is your first time creating an application, or your first application was denied, you will be presented with a *Create Application* link. Click on this to start creating your new application.
@@ -24,13 +27,23 @@ Regardless of the status of any of your applications, you can always review them
 # Department Chairs
 Department chairs are notified once an application has been submitted with their email address specified as the applicant's department chair's address. Once you log into the system, you will have access to an *Approve Applications* link, which will specify the total number of applications you have to approve.
 
-By clicking the link, a list will appear
+By clicking the link, a list will appear with the applications waiting for your approval. To approve an application, just click on its link, scroll to the bottom, and type in your name. Then, just click the *Approve Application* button.
+
+At this point, you are still free to view the applications that have been associated with you, but you will be unable to modify anything.
 
 # HIGE Staff
 ## Committee Members
+As a committee member, you have the ability to view all applications through the application list. You will also be able to view staff notes, which only other staff members can view. However, you won't be able to make any modifications to the applications.
 
 ## Application Approvers
+As an application approver, you not only have the ability to view all applications, but you can also approve, deny, or hold them as well. Doing so requires that you write an email to be sent out to the applicant upon submission. If you are approving the application, you must specify an amount awarded as well.
+
+You will also be able to create staff notes for yourself and other staff members to see in regards to the current application.
 
 ## Final Report Approvers
+Similar to application approvers, final reports approvers can view all applications, and approve, deny, or hold final reports. This too requires sending an email to the applicant upon submission. You may also access and modify staff notes for the current application.
 
 ## Administrators
+Administrators can do everything the application approvers and final report approvers can do. In addition, they can modify fields of the applications & reports via an admin edit menu at the top of each page. Toggling this edit mode on will open each appropriate field to be modified while temporarily removing your ability to approve/deny/hold. You can save any new changes or reload previously saved data in case you want to cancel.
+
+Also, you can access the *Administrator Page*. From here, you can quickly assign and remove HIGE staff from various roles. The only thing you cannot do is remove yourself as an administrator.

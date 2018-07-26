@@ -12,8 +12,6 @@ A very popular JavaScript library that AngularJS uses. Technically, AngularJS ma
 ## Bootstrap (version 3.3.7)
 Used to easily achieve more modern-styled elements and responsive design. Allows the site to change its looks across many devices to keep looking good.
 
-
-
 # Stored Dependencies
 These dependencies are actually stored as project files within the repository.
 

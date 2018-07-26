@@ -7,7 +7,7 @@ These dependencies are linked to from a static html file included in the header 
 This is the JavaScript framework upon which much of the client-side interactivity is built. It is what allows for easy separation of the view and controller, as well as dynamic variable binding.
 
 ## jQuery (version 3.2.1)
-A very popular JavaScript library that AngularJS uses. Technically, AngularJS may be functional without it, as it includes its own minified jQuery fallback, but for now it's there just in case.
+A very popular JavaScript library that AngularJS uses. Technically, AngularJS may be functional without it, as it includes its own minified jQuery fallback, but for now it's there just in case. It used to be used for some other bits of client side interactivity before it was replaced with AngularJS code.
 
 ## Bootstrap (version 3.3.7)
 Used to easily achieve more modern-styled elements and responsive design. Allows the site to change its looks across many devices to keep looking good.

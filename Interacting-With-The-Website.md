@@ -1,3 +1,8 @@
+ - [All Users](#all-users)
+ - [Applicants](#applicants)
+ - [Department Chairs](#department-chairs)
+ - [HIGE Staff](#hige-staff)
+
 This document exists to help explain the usage of this website for new users. It describes the various 'roles' of the site, from applicants to admins. It is assumed that you have already logged in through the Central Authentication Service and are on the homepage.
 
 # All Users

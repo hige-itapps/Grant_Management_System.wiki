@@ -24,4 +24,13 @@ Regardless of the status of any of your applications, you can always review them
 # Department Chairs
 Department chairs are notified once an application has been submitted with their email address specified as the applicant's department chair's address. Once you log into the system, you will have access to an *Approve Applications* link, which will specify the total number of applications you have to approve.
 
-By clicking the link, a list will appear 
+By clicking the link, a list will appear
+
+# HIGE Staff
+## Committee Members
+
+## Application Approvers
+
+## Final Report Approvers
+
+## Administrators

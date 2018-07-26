@@ -1,8 +1,8 @@
 Welcome to the Grant Management System Documentation Homepage!
 
-- [Server Setup](Server-Setup)
 - [Interacting with the Website](Interacting-With-The-Website)
 - [Manipulating the Database](Manipulating-The-Database)
+- [Server Setup](Server-Setup)
 - [External Dependencies](External-Dependencies)
 - [CAS Configuration](CAS-Configuration)
 

@@ -1,9 +1,11 @@
-This document exists to help explain the usage of this website for new users. It describes the various 'roles' of the site, from applicants to admins. It is assumed that you have already logged in and are on the homepage.
+This document exists to help explain the usage of this website for new users. It describes the various 'roles' of the site, from applicants to admins. It is assumed that you have already logged in through the Central Authentication Service and are on the homepage.
 
 # All Users
 Everyone should be able to access the homepage without any issues. From here, you will be presented with a list of links to various pages based on your permissions.
 
 Everyone can also access some variation of the application list, although new applicants will not immediately have this option. From here, you can see all the applications associated with you, which can be filtered by name, cycle, date, and status. Additionally, you can click the *Download Summary Sheet* button at the bottom of the page to download an excel file containing summarized details of all the currently filtered applications.
+
+At the top of the page, you will see the site header, containing the site's icon and title. To the right, there are two buttons: *Home*, which simply redirects to the homepage, and *Logout*, which signs you out of CAS (although it is still recommended to close your browser afterwards).
 
 # Applicants
 ## New Applicants

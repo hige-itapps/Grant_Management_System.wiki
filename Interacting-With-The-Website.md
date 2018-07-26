@@ -8,7 +8,7 @@ You will need to fill in most of the fields in the application form, such as tra
 
 You may upload a proposal narrative and supporting documents as well. However, you will not be able to delete files after they are uploaded to the server, so make sure not to upload the wrong ones!
 
-Once the entire form is filled out with no errors, you can submit your application. A notification will pop up to let you know that your form successfully submitted and that your specified department chair was emailed to let them know to approve it, or if there was an error, it will let you know. If there was an error, you should report it to the system admin, otherwise you are done for now.
+Once the entire form is filled out with no errors, you can submit your application. A notification will pop up to let you know that your form successfully submitted and that your specified department chair was emailed to let them know to approve it, or if there was an error, it will tell you. If there was an error, you should report it to the system admin, otherwise you are done for now.
 
 Your application will automatically be set to the *Pending* status, and will remain that way until HIGE staff approves, denies, or holds it.
 

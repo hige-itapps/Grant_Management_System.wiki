@@ -40,12 +40,12 @@ At this point, you are still free to view the applications that have been associ
 As a committee member, you have the ability to view all applications through the application list. You will also be able to view staff notes, which only other staff members can view. However, you won't be able to make any modifications to the applications.
 
 ## Application Approvers
-As an application approver, you not only have the ability to view all applications, but you can also approve, deny, or hold them as well. Doing so requires that you write an email to be sent out to the applicant upon submission. If you are approving the application, you must specify an amount awarded as well.
+As an application approver, you not only have the ability to view all applications, but you can also approve, deny, or hold them as well. Doing so requires that you write an email to be sent out to the applicant upon confirmation. If you are approving the application, you must specify an amount awarded as well.
 
 You will also be able to create staff notes for yourself and other staff members to see in regards to the current application.
 
 ## Final Report Approvers
-Similar to application approvers, final reports approvers can view all applications, and approve, deny, or hold final reports. This too requires sending an email to the applicant upon submission. You may also access and modify staff notes for the current application.
+Similar to application approvers, final reports approvers can view all applications, and approve, deny, or hold final reports. This too requires sending an email to the applicant upon confirmation. You may also access and modify staff notes for the current application.
 
 ## Administrators
 Administrators can do everything the application approvers and final report approvers can do. In addition, they can modify fields of the applications & reports via an admin edit menu at the top of each page. Toggling this edit mode on will open each appropriate field to be modified while temporarily removing your ability to approve/deny/hold. You can save any new changes or reload previously saved data in case you want to cancel.

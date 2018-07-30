@@ -14,6 +14,6 @@ This is a list of changes & features that would benefit the project, but for one
 
  - [ ] Test with screen readers, and other accessibility tests. Although this project was built with accessibility in mind (we followed the WCAG 2.0 AA guidelines, using the SiteImprove Chrome plugin for assistance), it was never tested with any screen readers. Running tests of this nature could be very helpful.
 
- - [ ]
+ - [ ] Implementation & Browser testing. Right now, implementation testing is done 100% automatically. It would be nice to automate at least part of it. Also, it would be nice to be able to test automatically on different versions of different browsers. Tools like Selenium could help with this.
 
 Many of these issues could be mitigated if the system was rewritten with a newer framework, such as the MEAN stack. However, it would take an unreasonable amount of time to do this... unless the scope of the project is significantly expanded (like if it is turned into a general-use webform application for the university).

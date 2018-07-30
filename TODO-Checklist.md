@@ -4,4 +4,10 @@ This is a list of changes & features that would benefit the project, but for one
 
  - [ ] Better usage of classes and methods. Right now, there are only 2 main classes: applications and final reports. Besides the constructors for these, and a couple very simple methods, everything else just exists as global functions and variables. If these were to be reorganized as classes with clear methods, it would make it much easier to understand the project as a whole. In addition, it would make it easier to do mock testing, as you could easily supply objects as dependencies within each classes' constructors.
 
+ - [ ] Organized JavaScript functions. In a similar vein as above, the JavaScript files are not organized as well as they could/should be. Some functions are just copy/pasted between pages, when they could be shared. 
+
+ - [ ] Modify application/report approval so that they can be approved separately from sending emails. Out of everything, this would probably take the least work. It was mentioned at some point that it would be nice to be able to set the status of an application without having to send an email right away. However, if this change is made, it may cause problems down the road, because the admin/approver may forget to send the email when they're ready.
+
+ - [ ] Design a real API. Although AJAX is possible with files in the /ajax directory, it is quite a mess. There is a lot of shared content between those files- lots of redundant code & error messages. It's currently difficult and clunky to navigate between them and modify them. Newer frameworks like the MEAN stack simplify this significantly by defining API points within a single file.
+
 Many of these issues could be mitigated if the system was rewritten with a newer framework, such as the MEAN stack. However, it would take an unreasonable amount of time to do this... unless the scope of the project is significantly expanded (like if it is turned into a general-use webform application for the university).

@@ -14,7 +14,7 @@ To set up the testing framework on your machine, you will need to follow a few s
 
 5. **Install a local MySQL/MariaDB server.** When I set it up on Windows, I used version 8.0, and set it up to run as a service in the background. You may want MySQL Workbench 8.0 as well to help with administration. Note- I had to configure my password to work locally; to do so, I used the command "ALTER USER 'username'@'ip_address' IDENTIFIED WITH mysql_native_password BY 'password';" (with my real username & ip).
 
-6. Set up the testconfig file. This is just like setting up the config file for the server; you'll have to remove the sample_ from the beginning of the filename, and input the appropriate database username and password. The database name should also match that of the production server.
+6. **Set up the testconfig file.** This is just like setting up the config file for the server; you'll have to remove the sample_ from the beginning of the filename, and input the appropriate database username and password. The database name should also match that of the production server.
 
 And that's it! At this point, you can proceed to automatically run the saved tests. This should be done every time before committing any code.
 

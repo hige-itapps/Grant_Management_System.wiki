@@ -1,3 +1,10 @@
+- [Client Model](#client-model)
+- [Client View](#client-view)
+- [Client Controller](#client-controller)
+- [Server Model](#server-model)
+- [Server View](#server-view)
+- [Server Controller](#server-controller)
+
 This page documents the basic code structures of the project, so that you can get a general understanding of where things are and why they are made a certain way. Check out other documentation for more lower-level details and specifics.
 
 # Client and Server MVC structure

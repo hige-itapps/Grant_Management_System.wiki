@@ -1,5 +1,7 @@
  - [Getting Started](#getting-started)
  - [Table Definitions](#table-definitions)
+ - [Importing Schema](#importing-schema)
+ - [Exporting And Importing Data](#exporting-and-importing-data)
  - [Creating Records](#creating-records)
  - [Retrieving Records](#retrieving-records)
  - [Updating Records](#updating-records)
@@ -102,6 +104,10 @@ At the time of writing, there are 10 tables in the database. These are listed be
  -	**ApplicationID [INT(11)] PK** – *Foreign key* on the associated application’s ID from the applications table.
  -	**Note [TEXT]** – The full note's text.
  
+# Importing Schema
+
+# Exporting And Importing Data
+
 # Creating Records
 The MySQL Workbench app’s GUI makes it easy to perform any basic CRUD actions. To create a record, start by loading up the table of your choice. Scroll to the bottom of the table where you will find a blank line. Simply type in your data to be added into each corresponding box. Finally, click off the input box, find the ‘Apply’ button down and to the right, and confirm your additions. 
 

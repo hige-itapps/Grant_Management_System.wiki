@@ -10,4 +10,10 @@ This is a list of changes & features that would benefit the project, but for one
 
  - [ ] Design a real API. Although AJAX is possible with files in the /ajax directory, it is quite a mess. There is a lot of shared content between those files- lots of redundant code & error messages. Return values are just arrays with undefined parameters, but they could instead be returned as a structured message object. It's currently difficult and clunky to navigate between them and modify them. Newer frameworks like the MEAN stack simplify this significantly by defining API points within a single file.
 
+ - [ ] Redesign parts of the database for efficiency and simplicity. With the database set up the way it is, there is more redundancy than necessary. For example, there are 4 tables for different HIGE staff members, plus another one for applicants, when you really only need 1 table to hold BroncoNetID, Name, and Position (if any). Certain tables would work better with a No-SQL structure too; for example, instead of having applications_budgets separate from applications, they could just be stored within the applications' data in a JSON database like MongoDB.
+
+ - [ ] Test with screen readers, and other accessibility tests. Although this project was built with accessibility in mind (we followed the WCAG 2.0 AA guidelines, using the SiteImprove Chrome plugin for assistance), it was never tested with any screen readers. Running tests of this nature could be very helpful.
+
+ - [ ]
+
 Many of these issues could be mitigated if the system was rewritten with a newer framework, such as the MEAN stack. However, it would take an unreasonable amount of time to do this... unless the scope of the project is significantly expanded (like if it is turned into a general-use webform application for the university).

@@ -6,6 +6,6 @@ Welcome to the Grant Management System Documentation Homepage!
 - [External Dependencies](External-Dependencies)
 - [Code Structure](Code-Structure)
 - [Unit Testing](Unit-Testing)
-- [CAS Configuration](CAS-Configuration)
+- [TODO: CAS Configuration](CAS-Configuration)
 
 Click on any of the links for specific documentation.

@@ -6,23 +6,18 @@ To set up the testing framework on your machine, you will need to follow a few s
 
 1. **Install PHP v7.2.5 or newer.** When I set it up on Windows, I put it under C: PHP7 (follow steps from: http://kizu514.com/blog/install-php7-and-composer-on-windows-10/)
 
-2. 
+2. **Install Composer.** This is a PHP package manager, which supports PHPUnit. Follow steps from: https://getcomposer.org/doc/00-intro.md
 
-3. 
+3. **Install PHPUnit using Composer.** This is the testing suite which is required for any testing to occur. Follow steps from: https://phpunit.de/getting-started/phpunit-7.html
 
- You will have to modify the testconfig file to fit your needs. You will also need to have an instance of MySQL running to match the testconfig file, including username, password, and the test database name. The test database should follow the schema of the real one; use the .sql file found in the root of this project to import it. It is recommended not to run these tests on the production server while currently in-production, use a separate machine if possible; 
+4. **Install DbUnit using Composer.** This allows PHPUnit to carry out database tests. You basically just do the same thing you do to install PHPUnit (on Windows, I ran the command: "composer require --dev phpunit/dbunit ^4")
 
-Steps (I took) to get PHP unit testing working on Windows:
+5. **Install a local MySQL/MariaDB server.** When I set it up on Windows, I used version 8.0, and set it up to run as a service in the background. You may want MySQL Workbench 8.0 as well to help with administration. Note- I had to configure my password to work locally; to do so, I used the command "ALTER USER 'username'@'ip_address' IDENTIFIED WITH mysql_native_password BY 'password';" (with my real username & ip).
 
+6. Set up the testconfig file. This is just like setting up the config file for the server; you'll have to remove the sample_ from the beginning of the filename, and input the appropriate database username and password. The database name should also match that of the production server.
 
-Install Composer (follow steps from: https://getcomposer.org/doc/00-intro.md)
+And that's it! At this point, you can proceed to automatically run the saved tests. This should be done every time before committing any code.
 
-Install PHPUnit using composer (follow steps from: https://phpunit.de/getting-started/phpunit-7.html)
+To run a single test from the command line, type: vendor\bin\phpunit tests\verification\areCyclesFarEnoughApartTest.php (just as an example).
 
-Install DbUnit by typing: composer require --dev phpunit/dbunit ^4 (same thing as installing PHPUnit)
-
-Install local MySQL server v8.0 and run it as a service; also install mysql workbench v8.0. In addition, configure password to work locally with "ALTER USER 'username'@'ip_address' IDENTIFIED WITH mysql_native_password BY 'password';" (you may have to configure it differently depending on your machine/mysql build)
-
-To run a single test from the command line, type: vendor\bin\phpunit tests\verification\areCyclesFarEnoughApartTest.php
-
-To run ALL tests (which should probably be done before committing any code), type: vendor\bin\phpunit tests; This may take a few minutes to complete
+To run ALL tests, type: vendor\bin\phpunit tests. This may take a few minutes to complete, mostly due to the database functions which need to reset the database every time.

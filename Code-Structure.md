@@ -1,4 +1,4 @@
-This page documents the basic code structures of the project, so that you can get a general understanding of where things are and why they are made a certain way. We'll start with a higher-level description and then work down to lower levels.
+This page documents the basic code structures of the project, so that you can get a general understanding of where things are and why they are made a certain way. Check out other documentation for more lower-level details and specifics.
 
 # Client and Server MVC structure
 As with many web projects, this one follows a general MVC (Model, View, Controller) structure that is split between the client and the server.

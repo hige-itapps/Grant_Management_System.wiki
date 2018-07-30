@@ -1,5 +1,7 @@
 Welcome to the Grant Management System Documentation Homepage!
 
+Click on any of the links below for specific documentation:
+
 - [Interacting with the Website](Interacting-With-The-Website)
 - [Manipulating the Database](Manipulating-The-Database)
 - [Server Setup](Server-Setup)
@@ -7,5 +9,3 @@ Welcome to the Grant Management System Documentation Homepage!
 - [Code Structure](Code-Structure)
 - [Unit Testing](Unit-Testing)
 - [TODO Checklist](TODO-Checklist)
-
-Click on any of the links for specific documentation.

@@ -1,0 +1,1 @@
+With test-driven development, it is important to be able to automatically test the project's code before committing. 

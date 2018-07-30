@@ -39,10 +39,46 @@ Most of the server functions can be found in /functions:
 
 Lastly, there is another directory, /ajax, which as the name suggests is used for asynchronous calls from JavaScript. Essentially, this directory is the API of the project. The functionality of each function varies greatly; some of them just call a single database function, whereas others call different functions in succession. Here is a general overview of each file (although many of them are self-explanatory):
 
- - **add_admin.php** - adds a specified admin to the database, if the caller is an admininstrator
+ - **add_admin.php** - adds a specified admin to the database, if the caller is an administrator.
 
- - **add_application_approver.php** - adds a specified application approver to the database, if the caller is an admininstrator
+ - **add_application_approver.php** - adds a specified application approver to the database, if the caller is an administrator.
 
- - **add_committee_member.php** - adds a specified committee member to the database, if the caller is an admininstrator
+ - **add_committee_member.php** - adds a specified committee member to the database, if the caller is an administrator.
 
- - **add_final_report_approver.php** - adds a specified final report approver to the database, if the caller is an admininstrator
+ - **add_final_report_approver.php** - adds a specified final report approver to the database, if the caller is an administrator.
+
+ - **approve_application.php** - sets the status of an application to the specified status ("Approved", "Denied", or "Hold"). If this is successful, a specified custom email is also sent out to the applicant. This all requires being an application approver or administrator.
+
+ - **approve_final_report.php** - sets the status of a final report to the specified status ("Approved", "Denied", or "Hold"). If this is successful, a specified custom email is also sent out to the applicant. This all requires being an final report approver or administrator.
+
+ - **chair_approval.php** - signs an application with the specified department chair's signature; the caller must be the application's associated department chair.
+
+ - **download_file.php** - this function is unusual because it redirects to the php function in /functions/documents.php *downloadDoc*, which makes it *technically* not AJAX. It is still used in the same way though, and doesn't destroy forms when called (unlike typical PHP redirection). If everything works correctly, the specified document is downloaded in the browser. This requires having permission to view the specified document.
+
+- **get_admins.php** - retrieves a list of all admins, if the caller is an administrator.
+
+- **get_applications.php** - retrieves a specified application, if the caller has permission to see it.
+
+- **get_application_approvers.php** - retrieves a list of all application approvers, if the caller is an administrator.
+
+- **get_committee_members.php** - retrieves a list of all committee members, if the caller is an administrator.
+
+- **get_final_report.php** - retrieves a specified final report, if the caller has permission to see it.
+
+- **get_final_report_approvers.php** - retrieves a list of all final report approvers, if the caller is an administrator.
+
+- **remove_admin.php** - removes a specified admin from the database, if the caller is an administrator. Also, the specified admin to remove cannot be the same as the caller.
+
+- **remove_application_approver.php** - removes a specified application approver from the database, if the caller is an administrator.
+
+- **remove_committee_member.php** - removes a specified committee member from the database, if the caller is an administrator.
+
+- **remove_final_report_approver.php** - removes a specified final report approver from the database, if the caller is an administrator.
+
+- **save_note.php** - saves a specified staff note to the database, if the caller is part of HIGE staff.
+
+- **submit_application.php** - if the caller owns the application, this function inserts it into the database, uploads specified documents if the insertion was successful, and then sends an email to the department chair if the upload & insertion were successful. Otherwise, if the caller is an administrator, this function updates the application in the database, and then uploads the specified documents if the insertion was successful.
+
+- **submit_final_report.php** - if the caller owns the report, this function inserts it into the database, and then uploads specified documents if the insertion was successful. Otherwise, if the caller is an administrator, this function updates the application in the database, and then uploads the specified documents if the insertion was successful.
+
+- **upload_file.php** - uploads the specified user documents to the /uploads directory, if the caller owns the application or is an administrator.

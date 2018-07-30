@@ -1,3 +1,7 @@
 This is a list of changes & features that would benefit the project, but for one reason or another weren't implemented yet:
 
- - [ ] Stuff
+ - [ ] Full code coverage with unit tests. The testing framework we use now (PHPUnit) was brought in very late in development; it was difficult just to get it to where it is now. Unfortunately, it only covers a few PHP files, whereas it should really cover 100% of the code. This would not be an easy task; mail client testing would be needed, more functions would have to be rewritten to accept objects as dependencies (to avoid issues with things like timestamps for example), and another testing suite would probably have to be introduced for the JavaScript files. Despite the difficulty in doing this, it may very well be worth the effort, especially if this project is to be expanded to support more functionality.
+
+ - [ ] Better usage of classes and methods. Right now, there are only 2 main classes: applications and final reports. Besides the constructors for these, and a couple very simple methods, everything else just exists as global functions and variables. If these were to be reorganized as classes with clear methods, it would make it much easier to understand the project as a whole. In addition, it would make it easier to do mock testing, as you could easily supply objects as dependencies within each classes' constructors.
+
+Many of these issues could be mitigated if the system was rewritten with a newer framework, such as the MEAN stack. However, it would take an unreasonable amount of time to do this... unless the scope of the project is significantly expanded (like if it is turned into a general-use webform application for the university).

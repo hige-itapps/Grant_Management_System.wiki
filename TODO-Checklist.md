@@ -16,4 +16,6 @@ This is a list of changes & features that would benefit the project, but for one
 
  - [ ] Implementation & Browser testing. Right now, implementation testing is done 100% manually. It would be nice to automate at least part of it. Also, it would be nice to be able to test automatically on different versions of different browsers. Tools like Selenium could help with this.
 
+ - [ ] Simplify external dependencies. Currently, some dependencies are just links to scripts, others have their entire source code saved in the project, and others are controlled by a package manager (Composer). This should probably be changed for consistency.
+
 Many of these issues could be mitigated if the system was rewritten with a newer framework, such as the MEAN stack. However, it would take an unreasonable amount of time to do this... unless the scope of the project is significantly expanded (like if it is turned into a general-use webform application for the university). Hopefully anyone who uses or updates this project in the future doesn't run into any significant issues because of the points listed above.

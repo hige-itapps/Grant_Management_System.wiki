@@ -29,20 +29,20 @@ Each .php page contains some PHP code at the top, which imports various function
 
 Most of the server functions can be found in /functions:
 
- - The most important one is database.php; This contains plenty of useful functions for communicating with the database. For example, these functions can submit applications, verify users as HIGE staff by using Bronco NetIDs, and add new staff members. No other functions in the entire project should interact directly with the database. A few of the functions in this file only call other functions, used mainly to verify permissions.
+ - **database.php** - The most important one of all. This contains plenty of useful functions for communicating with the database. For example, these functions can submit applications, verify users as HIGE staff by using Bronco NetIDs, and add new staff members. No other functions in the entire project should interact directly with the database. A few of the functions in this file only call other functions, used mainly to verify permissions.
 
- - customEmail.php contains functionality for sending custom email messages. This way, applicants can be notified when a change had occurred with their applications.
+ - **customEmail.php** - contains functionality for sending custom email messages. This way, applicants can be notified when a change had occurred with their applications.
 
- - cycles.php has functions relating to cycles. With this, it is possible to determine cycle names and which cycles applicants are allowed to submit for.
+ - **cycles.php** - holds functions relating to cycles. With this, it is possible to determine cycle names and which cycles applicants are allowed to submit for.
 
- - documents.php provides support for working with documents, including file uploads, downloads, and reading file names from a directory.
+ - **documents.php** - provides support for working with documents, including file uploads, downloads, and reading file names from a directory.
 
 Lastly, there is another directory, /ajax, which as the name suggests is used for asynchronous calls from JavaScript. Essentially, this directory is the API of the project. The functionality of each function varies greatly; some of them just call a single database function, whereas others call different functions in succession. Here is a general overview of each file (although many of them are self-explanatory):
 
- - add_admin.php - adds a specified admin to the database, if the caller is an admininstrator
+ - **add_admin.php** - adds a specified admin to the database, if the caller is an admininstrator
 
- - add_application_approver.php - adds a specified application approver to the database, if the caller is an admininstrator
+ - **add_application_approver.php** - adds a specified application approver to the database, if the caller is an admininstrator
 
- - add_committee_member.php - adds a specified committee member to the database, if the caller is an admininstrator
+ - **add_committee_member.php** - adds a specified committee member to the database, if the caller is an admininstrator
 
- - add_final_report_approver.php - adds a specified final report approver to the database, if the caller is an admininstrator
+ - **add_final_report_approver.php** - adds a specified final report approver to the database, if the caller is an admininstrator

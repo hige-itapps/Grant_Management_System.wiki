@@ -1,1 +1,1 @@
-Haenicke Institute For Global Education, 2018
+Haenicke Institute For Global Education

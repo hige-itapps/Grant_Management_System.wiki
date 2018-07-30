@@ -4,6 +4,7 @@ Welcome to the Grant Management System Documentation Homepage!
 - [Manipulating the Database](Manipulating-The-Database)
 - [Server Setup](Server-Setup)
 - [External Dependencies](External-Dependencies)
+- [Code Structure](Code-Structure)
 - [CAS Configuration](CAS-Configuration)
 
 Click on any of the links for specific documentation.

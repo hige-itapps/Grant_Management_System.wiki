@@ -9,7 +9,7 @@
 
 Despite this project containing many important web files, **the core of the system is the database itself**. If the information in the database is wrong, then everything else will be wrong too; and very often, the database is the root cause of other issues. Therefore, it is extremely important that you should be able to modify the database directly without relying solely on the front-end interfaces, just in case.
 
-This documentation specifically describes the MySQL structure of the database, and how to create, remove, update, and delete records (known as *CRUD* operations) for every table with specific examples. This documentation assumes that you will be using the MySQL Workbench application to connect to the database, and that you have all CRUD permissions enabled for your account.
+This documentation specifically describes the SQL structure of the database, and how to create, remove, update, and delete records (known as *CRUD* operations) for every table with specific examples. This documentation assumes that you will be using the MySQL Workbench application to connect to the database, and that you have all CRUD permissions enabled for your account. It is always possible to use a different client application to interact with the database, if preferred.
 
 # Getting Started
 In order to do anything at all, you first need to open up your connection to the database. Open the MySQL Workbench application, then look to your “MySQL Connections” tab. If you have not done so already, create a connection to the database using the hostname, port number, and other configuration options specified by the administrator. Double click on the connection to open it.
@@ -105,8 +105,22 @@ At the time of writing, there are 10 tables in the database. These are listed be
  -	**Note [TEXT]** – The full note's text.
  
 # Importing Schema
+MySQL Workbench has excellent support for importing and exporting schemas and data. To import the schema, look for a tab on the left labeled *Management*. Under it, you should see a *Data Import* option, so click that.
+
+Here you will now have the choice to load from a directory or a file. Our schema is stored in a self-contained file, so select that option, then navigate to the project file titled *database_schema.txt*. After selecting that, go to the *Default Schema to be Imported To* panel directly underneath, click *New*, and type "iefdf" as the new default schema name.
+
+Now, at the bottom of the page, there is a dropdown menu for choosing to import just the data, just the schema, or both. Select *Dump Structure Only* since that is the goal. Finally, you can press the *Start Import* button to complete the import!
 
 # Exporting And Importing Data
+Working with data is just as easy as importing schemas. To start a data export, click on the *Data Export* button under the *Management* tab.
+
+First, you must select the schema from which you wish to save data. Click the checkbox next to the "iefdf" schema, and make sure the dropdown below says *Dump Data Only*.
+
+Below that, there is an *Objects to Export* panel. Make sure these are all unchecked.
+
+Below that is the *Export Options* panel. Select the *Export to Self-Contained File* option, and create a file wherever you prefer. Also select the *Create Dump in a Single Transaction* checkbox to ensure everything is imported at once. Then you can press the *Start Export* button to finish!
+
+To import data, follow the steps that you would take to import the schema, but obviously make sure to choose the correct file, as well as the *Dump Data Only* option from the dropdown menu. Just press *Start Import*, and then you're done!
 
 # Creating Records
 The MySQL Workbench app’s GUI makes it easy to perform any basic CRUD actions. To create a record, start by loading up the table of your choice. Scroll to the bottom of the table where you will find a blank line. Simply type in your data to be added into each corresponding box. Finally, click off the input box, find the ‘Apply’ button down and to the right, and confirm your additions. 

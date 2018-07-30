@@ -7,6 +7,5 @@ Welcome to the Grant Management System Documentation Homepage!
 - [Code Structure](Code-Structure)
 - [Unit Testing](Unit-Testing)
 - [TODO Checklist](TODO-Checklist)
-- [TODO: CAS Configuration](CAS-Configuration)
 
 Click on any of the links for specific documentation.

@@ -21,5 +21,5 @@ This library allows the site to securely connect to WMU's CAS servers to create 
 ## PHPMailer (version 6.0.2) - in root directory
 Allows the system to easily connect to mail clients to send emails to users.
 
-## FileSaver.js (version 1.3.8) - in root directory
+## FileSaver.js (version 1.3.8) - in /client/include directory
 Javascript library which lets users create and download new files directly in the browser, used for the excel summary sheet.

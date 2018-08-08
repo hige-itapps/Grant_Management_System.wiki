@@ -20,7 +20,7 @@ Next, Apache must be configured to only allow direct access to the defined webpa
 # 3. Configure MySQL
 In MySQL, you must create an account so that the site can interact with the database. You should randonmly generate a username/password, and securely store them.
 
-You will then need to import the grant application schema using the database_schema.sql file. During development we named this database 'iefdf', but you can name it to anything that makes sense; this will require modifying the top of the .sql file. Optionally, you may want to import other saved data with a saved file; see (Manipulating The Database)[Manipulating-The-Database] for more specific instructions.
+You will then need to import the grant application schema using the database_schema.sql file. During development we named this database 'iefdf', but you can name it to anything that makes sense; this will require modifying the top of the .sql file. Optionally, you may want to import other saved data with a saved file; see [Manipulating The Database](Manipulating-The-Database) for more specific instructions.
 
 # 4. Move Server Files To Server Directory
 Most (but not all!) of the files in the repository need to be moved over to the web hosting directory. These include: 

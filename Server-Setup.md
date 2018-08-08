@@ -10,17 +10,25 @@ This guide will describes the steps you will need to take when setting up a new 
 # 1. Set Up The LAMP Stack
 This application was built on the LAMP stack. Although it was originally built on WampServer, using a Windows version of the LAMP stack (WAMP), it should work on any modern LAMP build. It is recommended to use the most up-to-date long term stable release versions of these technologies.
 
+On our production server, we used Oracle Linux 7 (4.1.12-124.17.2.el7uek.x86_64), Apache 2.4.6, MariaDB 10.3.8, and PHP 7.2.8. All of these packages were managed with the Yum package manager.
+
 If you would like to set up the server as it was originally during development, download and install WampServer from http://www.wampserver.com/en/download-wampserver-64bits/. Specifically, we used version 3.0.6 which includes Wampserver 3.1.0, Apache 2.4.27, PHP 5.6.31, and MySQL 5.7.19. It is important to note though that we updated PHP to version 7.2.5. Notably, PHP 7 is required in order to use the included PHPUnit testing suite.
 
 # 2. Configure Apache
-First, set up the web hosting directory for the LAMP stack. With many pre-made LAMP options, this directory is usually labled under /www. This is the case with WampServer, in which case you must create the web hosting directory (currently labled 'IEFDF') under the /www directory. The full directory should look something like "C:\wamp64\www\IEFDF".
+First, set up the default web hosting directory for the LAMP stack. With many pre-made LAMP options, this directory is usually labled under something like /www or /html. In our production server, the full directory was "/var/www/html". In our dev server, the full directory was "C:\wamp64\www\IEFDF".
 
-Next, Apache must be configured to only allow direct access to the defined webpages. <<TODO: add directions for this>>
+Next, Apache must be configured so that the public root directory points to the project's /client directory. This should be done by modifying the apache config file. look for **DocumentRoot**, and change it to match the full directory (something like "/var/www/html/client"). On the production server, this had to be done once in /etc/httpd/conf/httpd.conf. On the dev server, this had to be done twice in httpd.conf and twice in httpd-vhosts.conf.
+
+Apache then needs to be modified to support SSL (HTTPS) connections. On the production server, we had to install the mod_ssl module with "yum install mod_ssl". We saved our SSL certificates/keys to a /ssl subdirectory under /etc/httpd. We then had to modify the Apache config file to create a VirtualHost to support this (see https://support.globalsign.com/customer/portal/articles/1225234).
+
+Additionally, when users go to the site's URL, they should automatically be directed to HTTPS even if they didn't specify the HTTPS header. Follow  https://www.sslshopper.com/apache-redirect-http-to-https.html to modify the Apache config file to do this.
 
 # 3. Configure MySQL
-In MySQL, you must create an account so that the site can interact with the database. You should randonmly generate a username/password, and securely store them.
+In MySQL, you must create an account so that the site can interact with the database. You should randonmly generate a username/password, and securely store them. This account should receive all permissions, or at least create, retrieve, and update permissions (see https://stackoverflow.com/questions/16287559/mysql-adding-user-for-remote-access).
 
 You will then need to import the grant application schema using the database_schema.sql file. During development we named this database 'iefdf', but you can name it to anything that makes sense; this will require modifying the top of the .sql file. Optionally, you may want to import other saved data with a saved file; see [Manipulating The Database](Manipulating-The-Database) for more specific instructions.
+
+On our production server, we had to enable TCP access on port 3306 (see https://mariadb.com/kb/en/library/configuring-mariadb-for-remote-client-access/) in able to remotely connect with a MySQL client. We also had to run the mysql_upgrade command at one point to make MariaDB recognize the updates.
 
 # 4. Move Server Files To Server Directory
 Most (but not all!) of the files in the repository need to be moved over to the web hosting directory. These include: 

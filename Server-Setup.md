@@ -1,9 +1,11 @@
  1. [Set Up The LAMP Stack](#1-set-up-the-lamp-stack)
  2. [Configure Apache](#2-configure-apache)
  3. [Configure MySQL](#3-configure-mysql)
- 4. [Move Server Files To Server Directory](#4-move-server-files-to-server-directory)
- 5. [Modify Config File](#5-modify-config-file)
- 6. [Final Tests](#6-final-tests)
+ 4. [Configure PHP](#4-configure-php)
+ 5. [Move Server Files To Server Directory](#5-move-server-files-to-server-directory)
+ 6. [Modify Config File](#6-modify-config-file)
+ 7. [Other Configurations](#7-other-configurations)
+ 8. [Final Tests](#8-final-tests)
  
 This guide will describes the steps you will need to take when setting up a new server. It is assumed that a compatible OS is already up and running.
 
@@ -23,6 +25,8 @@ Apache then needs to be modified to support SSL (HTTPS) connections. On the prod
 
 Additionally, when users go to the site's URL, they should automatically be directed to HTTPS even if they didn't specify the HTTPS header. Follow  https://www.sslshopper.com/apache-redirect-http-to-https.html to modify the Apache config file to do this.
 
+Lastly, the /uploads directory must be configured so that Apache can read/write to it; otherwise, file uploads & downloads won't be possible. On the production server, we had to change the Apache user group to own /var/www/html/uploads ("sudo chown -R apache:apache /var/www/html/uploads/"), with correct file permissions ("sudo chmod -R g+rw uploads/").
+
 # 3. Configure MySQL
 In MySQL, you must create an account so that the site can interact with the database. You should randonmly generate a username/password, and securely store them. This account should receive all permissions, or at least create, retrieve, and update permissions (see https://stackoverflow.com/questions/16287559/mysql-adding-user-for-remote-access).
 
@@ -30,7 +34,10 @@ You will then need to import the grant application schema using the database_sch
 
 On our production server, we had to enable TCP access on port 3306 (see https://mariadb.com/kb/en/library/configuring-mariadb-for-remote-client-access/) in able to remotely connect with a MySQL client. We also had to run the mysql_upgrade command at one point to make MariaDB recognize the updates.
 
-# 4. Move Server Files To Server Directory
+# 4. Configure PHP
+Depending on your LAMP stack, you may not have to modify PHP at all. On our production server, we had to install the php-xml module to support DOM functions. We also enabled PHP error messages for easier debugging.
+
+# 5. Move Server Files To Server Directory
 Most (but not all!) of the files in the repository need to be moved over to the web hosting directory. These include: 
  - sample_config.ini: sample configuration file to hold information such as relative directories and username/password combinations; this way, no critical information needs to be hard-coded
  - /client: all client-side code
@@ -39,12 +46,19 @@ Most (but not all!) of the files in the repository need to be moved over to the 
  - /include: holds phpCAS files & configuration and php class definitions
  - /PHPMAILER: dependency which allows for email messages to be sent from email clients in PHP
 
-# 5. Modify Config File
+It's easiest to use Git to clone the repo, and then (optionally) remove the irrelevant files.
+
+# 6. Modify Config File
 Perhaps the most important file is the configuration file, as described above. The first step is to remove "sample_" from the name, so it is just named "config.ini".
 
 Within this file, you will need to set all the variables to their appropriate values. This includes the database username/password, the mail server username/password, and more. Some variables may be correctly set ahead of time, but it is recommended to double check all of them regardless. String variables that have special characters need to have quotes around them, although all strings can have quotes around them with no issue.
 
-# 6. Final Tests
+# 7. Other Configurations
+On the production server, the system had to be configured to allow external mail server connections to send emails. We tried opening up port 587 for mailserver connection, using "sudo firewall-cmd --zone=public --add-port=587/tcp --permanent", but that had no effect. We had to set "sudo setsebool httpd_can_sendmail 1" and "sudo setsebool httpd_can_network_connect 1" for it to work.
+
+Note: at some point(s) throughout this setup you will probably have to restart Apache in order to detect some of your changes.
+
+# 8. Final Tests
 At this point, everything should be ready to go. However, there could have been an error when setting up the server, so it is imperitive that you test the application's functionality in full. Here is a basic checklist of functionality that you should verify:
   - [ ] Users (who aren't HIGE staff) can create and submit applications. Appropriate errors should pop up when fields are left empty or invalid data is given. Applicants can optionally upload file attachments. After submitting, applicants can no longer modify their applications, but they may attach more documents. Specified department chairs should be emailed with a confirmation message upon submission.
  - [ ] Department chairs can give their approval on other users' applications where appropriate. They can later view their associated applications, but make no changes.

@@ -25,17 +25,11 @@ You will then need to import the grant application schema using the database_sch
 # 4. Move Server Files To Server Directory
 Most (but not all!) of the files in the repository need to be moved over to the web hosting directory. These include: 
  - sample_config.ini: sample configuration file to hold information such as relative directories and username/password combinations; this way, no critical information needs to be hard-coded
- - index.php: a simple file which just redirects users to the homepage upon navigating to the site; this functionality might be configurable directly in Apache which would make this file redundant
- - favicon.ico: the site's icon, which appears in tabs where the site is loaded
- - /pages: files associated with each navigatable web page
+ - /client: all client-side code
  - /functions: general server-side PHP functions
- - /ajax: more specific server-side 'API'-style functions, usable by AJAX javascript calls
- - /style: simply holds the custom CSS style sheet
- - /images: holds site images
  - /uploads: an empty directory which will fill up over time with subdirectories containing user-uploaded files for their applications
- - /include: somewhat of a miscellaneous directory; holds phpCAS files & configuration, php class definitions, font files, and widely used static html files
+ - /include: holds phpCAS files & configuration and php class definitions
  - /PHPMAILER: dependency which allows for email messages to be sent from email clients in PHP
- - /FileSaver.js-master: dependency which allows users to create and download files directly in their browsers, used for excel summary sheet function on the application list page
 
 # 5. Modify Config File
 Perhaps the most important file is the configuration file, as described above. The first step is to remove "sample_" from the name, so it is just named "config.ini".

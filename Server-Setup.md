@@ -53,7 +53,7 @@ Perhaps the most important file is the configuration file, as described above. T
 
 Within this file, you will need to set all the variables to their appropriate values. This includes the database username/password, the mail server username/password, and more. Some variables may be correctly set ahead of time, but it is recommended to double check all of them regardless. String variables that have special characters need to have quotes around them, although all strings can have quotes around them with no issue.
 
-You may also have to modify /CAS/config.php. This specifies the directories to use in order to connect with CAS.
+You may also have to modify /CAS/config.php. This specifies the urls to use in order to integrate with CAS.
 
 # 7. Other Configurations
 On the production server, the system had to be configured to allow external mail server connections to send emails. We tried opening up port 587 for mailserver connection, using "sudo firewall-cmd --zone=public --add-port=587/tcp --permanent", but that had no effect. We had to set "sudo setsebool httpd_can_sendmail 1" and "sudo setsebool httpd_can_network_connect 1" for it to work.

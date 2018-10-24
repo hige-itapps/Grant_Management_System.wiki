@@ -11,7 +11,7 @@ This page documents the basic code structures of the project, so that you can ge
 As with many web projects, this one follows a general MVC (Model, View, Controller) structure that is split between the client and the server. Client files are found within the /client subdirectory, whereas server files are at root.
 
 ## Client Model
-The client has no real model, because for now, data is stored in associative arrays rather than well-defined objects.
+The client has no real model, because currently, data is stored in associative arrays rather than well-defined objects.
 
 ## Client View
 All of the views can be found under the /client directory. Inside here are subdirectories for each page. Each page's view is contained inside the associated .php file as standard HTML with some AngularJS tags within. This HTML is always underneath the main PHP code within the file, so that it is clearly separated from server-side content. Only a tiny, tiny bit of PHP is included inside the HTML, in order to import shared html head content and the site banner, to load a JavaScript Disabled page warning if applicable, and to display a *Permission Denied* page if the user is not allowed to view the current page.

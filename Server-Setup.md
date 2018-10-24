@@ -41,17 +41,19 @@ Depending on your LAMP stack, you may not have to modify PHP at all. On our prod
 Most (but not all!) of the files in the repository need to be moved over to the web hosting directory. These include: 
  - sample_config.ini: sample configuration file to hold information such as relative directories and username/password combinations; this way, no critical information needs to be hard-coded
  - /client: all client-side code
- - /functions: general server-side PHP functions
+ - /server: server-side PHP code
  - /uploads: an empty directory which will fill up over time with subdirectories containing user-uploaded files for their applications
- - /include: holds phpCAS files & configuration and php class definitions
+ - /CAS: holds phpCAS files necessary for using the CAS module
  - /PHPMAILER: dependency which allows for email messages to be sent from email clients in PHP
 
 It's easiest to use Git to clone the repo, and then (optionally) remove the irrelevant files.
 
-# 6. Modify Config File
+# 6. Modify Config Files
 Perhaps the most important file is the configuration file, as described above. The first step is to remove "sample_" from the name, so it is just named "config.ini".
 
 Within this file, you will need to set all the variables to their appropriate values. This includes the database username/password, the mail server username/password, and more. Some variables may be correctly set ahead of time, but it is recommended to double check all of them regardless. String variables that have special characters need to have quotes around them, although all strings can have quotes around them with no issue.
+
+You may also have to modify /CAS/config.php. This specifies the directories to use in order to connect with CAS.
 
 # 7. Other Configurations
 On the production server, the system had to be configured to allow external mail server connections to send emails. We tried opening up port 587 for mailserver connection, using "sudo firewall-cmd --zone=public --add-port=587/tcp --permanent", but that had no effect. We had to set "sudo setsebool httpd_can_sendmail 1" and "sudo setsebool httpd_can_network_connect 1" for it to work.

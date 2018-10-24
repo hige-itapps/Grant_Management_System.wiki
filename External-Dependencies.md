@@ -15,7 +15,7 @@ Used to easily achieve more modern-styled elements and responsive design. Allows
 # Stored Dependencies
 These dependencies are actually stored as project files within the repository.
 
-## phpCAS (version 1.3.5) - in /include directory
+## phpCAS (version 1.3.5) - in /CAS directory
 This library allows the site to securely connect to WMU's CAS servers to create login sessions using Bronco NetIDs. Without this, there would be no good way to verify users.
 
 ## PHPMailer (version 6.0.2) - in root directory

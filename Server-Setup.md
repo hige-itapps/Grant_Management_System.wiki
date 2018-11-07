@@ -28,9 +28,13 @@ Additionally, when users go to the site's URL, they should automatically be dire
 Lastly, the /uploads directory must be configured so that Apache can read/write to it; otherwise, file uploads & downloads won't be possible. On the production server, we had to change the Apache user group to own /var/www/html/uploads ("sudo chown -R apache:apache /var/www/html/uploads/"), with correct file permissions ("sudo chmod -R g+rw uploads/").
 
 EDIT: both /uploads and /logs need permissions, and it may require slightly different commands:
+
 chcon -R -t httpd_sys_content_t /logs
+
 chcon -R -t httpd_sys_content_rw_t /logs
+
 chcon -R -t httpd_sys_content_t /uploads
+
 chcon -R -t httpd_sys_content_rw_t /uploads
 
 # 3. Configure MySQL

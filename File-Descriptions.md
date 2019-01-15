@@ -12,7 +12,24 @@ This page details each directory and file within the project, to a general degre
 
 # /client/
 Files that are loaded for primarily client-side interaction are stored here.
-Each example
+
+The first 5 directories listed below correspond to the different pages of the site. Each one contains a .php file which contains the html structure of the page and retrieves data upon being loaded, as well as a .js file which acts primarily as the AngularJS controller for that page, among other javascript code.
+
+## /administrator
+
+## /application
+
+## /application_list
+
+## /final_report
+
+## /home
+
+## /images
+
+## /include
+
+## /style
 
 
 

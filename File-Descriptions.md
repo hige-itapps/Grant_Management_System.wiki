@@ -11,7 +11,10 @@
 This page details each directory and file within the project, to a general degree. 
 
 # /client/
-As with many web projects, this one follows a general MVC (Model, View, Controller) structure that is split between the client and the server. Client files are found within the /client subdirectory, whereas server files are at root.
+Files that are loaded for primarily client-side interaction are stored here.
+Each example
+
+
 
  - **DatabaseHelper.php** - The most important one of all. This contains plenty of useful methods for communicating with the database. For example, it can submit applications, verify users as HIGE staff by using Bronco NetIDs, and add new staff members. No other functions in the entire project should interact directly with the database. Depending on the method, verification might or might not be done within it.
 

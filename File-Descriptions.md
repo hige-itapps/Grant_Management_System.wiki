@@ -1,11 +1,14 @@
-- [Client Model](#client-model)
-- [Client View](#client-view)
-- [Client Controller](#client-controller)
-- [Server Model](#server-model)
-- [Server View](#server-view)
-- [Server Controller](#server-controller)
+- [/client/](#client)
+- [/maintenance/](#maintenance)
+- [/scheduled_tasks/](#scheduled_tasks)
+- [/server/](#server)
+- [/sql/](#sql)
+- [/tests/](#tests)
+- [/uploads/](#uploads)
+- [/vendor/](#vendor)
+- [other files](#other_files)
 
-This page documents the basic MVC structure of the project, so that you can get a general understanding of where things are and why they are made a certain way. Check out other documentation for more lower-level details and specifics.
+This page details each directory and file within the project, to a general degree. 
 
 # Client and Server MVC structure
 As with many web projects, this one follows a general MVC (Model, View, Controller) structure that is split between the client and the server. Client files are found within the /client subdirectory, whereas server files are at root.

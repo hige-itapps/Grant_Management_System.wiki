@@ -45,14 +45,14 @@ At this point, you are still free to view the applications that have been associ
 As a committee member, you have the ability to view all applications through the application list. You will also be able to view staff notes, which only other staff members can view. However, you won't be able to make any modifications to the applications.
 
 ## Application Approvers
-As an application approver, you not only have the ability to view all applications, but you can also approve, deny, or hold them as well. Doing so requires that you write an email to be sent out to the applicant upon confirmation. If you are approving the application, you must specify an amount awarded as well.
+As an application approver, you not only have the ability to view all applications, but you can also approve, deny, or hold them as well. In addition, you can write an email to be sent out to the applicant upon confirmation. If you are approving the application, you must specify an amount awarded as well. Additionally, you may decline the application on behalf of the applicant, which is appropriate for when they were awarded a grant but chose not to use it.
 
 You will also be able to create staff notes for yourself and other staff members to see in regards to the current application.
 
 ## Final Report Approvers
-Similar to application approvers, final reports approvers can view all applications, and approve, deny, or hold final reports. This too requires sending an email to the applicant upon confirmation. You may also access and modify staff notes for the current application.
+Similar to application approvers, final reports approvers can view all applications, and approve or hold final reports. This also allows you to send an email to the applicant upon confirmation. You may also access and modify staff notes for the current application.
 
 ## Administrators
-Administrators can do everything the application approvers and final report approvers can do. In addition, they can modify fields of the applications & reports via an admin edit menu at the top of each page. Toggling this edit mode on will open each appropriate field to be modified while temporarily removing your ability to approve/deny/hold. You can save any new changes or reload previously saved data in case you want to cancel.
+Administrators can do everything the application approvers and final report approvers can do. In addition, they can modify fields of the applications & reports via an admin edit menu at the top of each page. Toggling this edit mode on will open each appropriate field to be modified while temporarily removing your ability to approve/deny/hold/decline. You can save any new changes or reload previously saved data in case you want to cancel. Additionally, you may fully delete any application, which will remove every piece of data for it (and any associated final report) besides any attached documents and the optional deletion email.
 
-Also, you can access the *Administrator Page*. From here, you can quickly assign and remove HIGE staff from various roles. The only thing you cannot do is remove yourself as an administrator.
+Also, you can access the *Administrator Page*. From here, you can quickly assign and remove HIGE staff from various roles. The only thing you cannot do is remove yourself as an administrator. You can also set a 'Site Warning', which is a yellow striped warning message that appears on every page of the site while active, allowing you to warn users of temporary circumstances- such as an upcoming site maintenance period.

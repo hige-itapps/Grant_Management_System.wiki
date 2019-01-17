@@ -6,9 +6,7 @@ This is a list of changes & features that would benefit the project, but for one
 
  - [ ] Organized JavaScript functions. In a similar vein as above, the JavaScript files are not organized as well as they could/should be. Some functions are just copy/pasted between pages, when they could be shared. 
 
- - [ ] Modify application/report approval so that they can be approved separately from sending emails. Out of everything, this would probably take the least work. It was mentioned at some point that it would be nice to be able to set the status of an application without having to send an email right away. However, if this change is made, it may cause problems down the road, because the admin/approver may forget to send the email when they're ready.
-
- - [ ] Simplify the API. Possibly return message objects rather than just associated arrays. De-spaghetti-ify some of the operations involved (for example, some error handling is done inside api.php, whereas some is done within the called classes; it could be made more obvious where this should occur).
+ - [ ] Simplify the API. Possibly return message objects rather than just associated arrays. Refactor some of the operations involved (for example, some error handling is done inside api.php, whereas some is done within the called classes; it could be made more obvious where this should occur).
 
  - [ ] Redesign parts of the database for efficiency and simplicity. With the database set up the way it is, there is more redundancy than necessary. For example, there are 4 tables for different HIGE staff members, plus another one for applicants, when you really only need 1 table to hold BroncoNetID, Name, and Position (if any). Certain tables would work better with a No-SQL structure too; for example, instead of having applications_budgets separate from applications, they could just be stored within the applications' data in a JSON database like MongoDB.
 
@@ -16,4 +14,4 @@ This is a list of changes & features that would benefit the project, but for one
 
  - [ ] Implementation & Browser testing. Right now, implementation testing is done 100% manually. It would be nice to automate at least part of it. Also, it would be nice to be able to test automatically on different versions of different browsers. Tools like Selenium could help with this.
 
-Many of these issues could be mitigated if the system was rewritten with a newer framework, such as the MEAN stack. However, it would take an unreasonable amount of time to do this... unless the scope of the project is significantly expanded (like if it is turned into a general-use webform application for the university). Hopefully anyone who uses or updates this project in the future doesn't run into any significant issues because of the points listed above.
+Many of these issues could be mitigated if the system was rewritten with a newer framework, such as the MEAN stack. This may be the recommended path forward if this system is to be significantly expanded.

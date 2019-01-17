@@ -1,6 +1,6 @@
 With test-driven development, it is important to be able to automatically test the project's code before committing. This was accomplished by using the PHP testing library PHPUnit. Currently only a subset of PHP files are tested. Each tested php file gets its own directory, with separate Test.php files within to test various functions.
 
-Note- **DO NOT run these tests on the production machine; when the tests run, they destroy data that was previously saved in the database in order to populate the tables with test data**. Also note that the tests will leave behind scrap data in the database- you do not have to remove this yourself for the tests to work, but if you are running this on the production server, make sure to wipe it clean before deploying.
+Note- **DO NOT run these tests on the production machine; when the tests run, they destroy data that was previously saved in the database in order to populate the tables with test data**. Also note that the tests will leave behind scrap data in the database- you do not have to remove this yourself for the tests to work.
 
 To set up the testing framework on your machine, you will need to follow a few steps:
 

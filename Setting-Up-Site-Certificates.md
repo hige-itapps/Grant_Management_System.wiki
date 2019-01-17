@@ -7,13 +7,21 @@ These are instructions on how to generate and utilize SSL certificates with the 
 3. use the command "openssl req -new -newkey rsa:2048 -nodes -keyout <yourdomain>.key -out <yourdomain>.csr" (replace <yourdomain> with something like globalexpertise.wmich.edu)
 
 4. fill out the prompted fields, example:
+
 Country Name (2 letter code) [XX]: US
+
 State or Province Name (full name) []: Michigan
+
 Locality Name (eg, city) [Default City]: Kalamazoo
+
 Organization Name (eg, company) [Default Company Ltd]: Western Michigan University
+
 Organizational Unit Name (eg, section) []: Haenicke Institute
+
 Common Name (eg, your name or your server's hostname) globalexpertise.wmich.edu
+
 Email Address []: hige-it@wmich.edu
+
 Leave challenge password and optional company name blank
 
 5. Submit CSR, get certificate information (from email)

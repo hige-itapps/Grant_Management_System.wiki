@@ -6,6 +6,7 @@
  - [Retrieving Records](#retrieving-records)
  - [Updating Records](#updating-records)
  - [Deleting Records](#deleting-records)
+ - [Automatic Database Backups](#automatic-database-backups)
 
 Despite this project containing many important web files, **the core of the system is the database itself**. If the information in the database is wrong, then everything else will be wrong too; and very often, the database is the root cause of other issues. Therefore, it is extremely important that you should be able to modify the database directly without relying solely on the front-end interfaces, just in case.
 
@@ -24,7 +25,7 @@ Now that you have a connection into the database, direct your attention to the l
 Doing this will result in a list of all the records within the table you chose (up to the specified limit, if any).
 
 # Table Definitions
-At the time of writing, there are 10 tables in the database. These are listed below, each one with a bullet-point list of every field it has. Some tables have fields which are *foreign keys* on other table’s fields, meaning they depend on them; if you wish to remove the record the foreign key refers to, you must either change the foreign key or delete the associated record first. Fields followed by 'PK' are the primary keys for their tables.
+At the time of writing, there are 11 tables in the database. These are listed below, each one with a bullet-point list of every field it has. Some tables have fields which are *foreign keys* on other table’s fields, meaning they depend on them; if you wish to remove the record the foreign key refers to, you must either change the foreign key or delete the associated record first. Fields followed by 'PK' are the primary keys for their tables.
 
 **1. administrators** – Holds information about the system’s administrators, mainly Jon and/or Dr. Metro-Roland. These users not only have the ability to modify the permissions of all other staff members, they also inherit all of their permissions within the program. For example, if the application approver can approve or deny applications, then so can the admin. NOTE- for this reason, to eliminate redundancy and possible future errors, please do not assign a user to both this category and another.	
  - **BroncoNetID [VARCHAR(20)] PK** – The user’s BroncoNetID.
@@ -80,7 +81,7 @@ At the time of writing, there are 10 tables in the database. These are listed be
  
 **7. emails** – Saves emails associated with a specific application/report
  - **ID [INT(11)] PK** – The unique ID for this email
- - **ApplicationID** – *Foreign key* on the associated application’s ID from the applications table.
+ - **ApplicationID [INT(11)]** – the associated application’s ID from the applications table.
  - **Subject [VARCHAR(100)]** – Subject of the email.
  - **Message [TEXT]** – The email's full message.
  - **Time [TIMESTAMP]** – Time of saving the email.
@@ -103,13 +104,19 @@ At the time of writing, there are 10 tables in the database. These are listed be
 **10. notes** – Saves notes associated with a specific application/report which are only visible to HIGE staff
  -	**ApplicationID [INT(11)] PK** – *Foreign key* on the associated application’s ID from the applications table.
  -	**Note [TEXT]** – The full note's text.
+
+**10. variables** – These are simple (name, value) global variables that are used throughout the site, that might not make sense to each have their own table. There are currently 2 of these: 'DatabaseLastBackedUp' which is a timestamp of the last time the database was backed up, and 'SiteWarning' which is an optional string to be displayed in the Site Warning banner at the top of each page of the site.
+ -	**Name [VARCHAR(30)] PK** – The variable's name.
+ -	**Value [TEXT]** – The variable's value.
  
 # Importing Schema
 MySQL Workbench has excellent support for importing and exporting schemas and data. To import the schema, look for a tab on the left labeled *Management*. Under it, you should see a *Data Import* option, so click that.
 
-Here you will now have the choice to load from a directory or a file. Our schema is stored in a self-contained file, so select that option, then navigate to the project file titled *database_schema.txt*. After selecting that, go to the *Default Schema to be Imported To* panel directly underneath, click *New*, and type "iefdf" as the new default schema name.
+Here you will now have the choice to load from a directory or a file. Our schema is stored in a self-contained file, so select that option, then navigate to the project file titled *schema.sql* in the /sql/ directory. After selecting that, go to the *Default Schema to be Imported To* panel directly underneath, click *New*, and type "iefdf" as the new default schema name.
 
 Now, at the bottom of the page, there is a dropdown menu for choosing to import just the data, just the schema, or both. Select *Dump Structure Only* since that is the goal. Finally, you can press the *Start Import* button to complete the import!
+
+There is also a *data.sql* file which is also necessary to import, as it contains default values for the variables table. This can be imported in the same way as the schema.sql file.
 
 # Exporting And Importing Data
 Working with data is just as easy as importing schemas. To start a data export, click on the *Data Export* button under the *Management* tab.
@@ -224,3 +231,6 @@ DELETE FROM hige.administrators WHERE Name = 'Gerald'
 ```
 DELETE FROM hige.administrators
 ```
+
+# Automatic Database Backups
+The production server is set to run the program /scheduled_tasks/DailyBackup.php twice a day, which creates a new SQL dump of all the data in the database(not including the schema itself) to the /backups/ directory each time. These backup files can be imported similarly to the schemas above, in case of an emergency. Only the backups from the last 24 hours are saved in /backups/; however, older backups can be found through the operating system's automated filesystem backups as well. This does not save user's files, as those are stored directly in /uploads/, so it is important to verify that directory's files if you ever revert the database.

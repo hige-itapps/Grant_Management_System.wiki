@@ -105,7 +105,7 @@ At the time of writing, there are 11 tables in the database. These are listed be
  -	**ApplicationID [INT(11)] PK** – *Foreign key* on the associated application’s ID from the applications table.
  -	**Note [TEXT]** – The full note's text.
 
-**10. variables** – These are simple (name, value) global variables that are used throughout the site, that might not make sense to each have their own table. There are currently 2 of these: 'DatabaseLastBackedUp' which is a timestamp of the last time the database was backed up, and 'SiteWarning' which is an optional string to be displayed in the Site Warning banner at the top of each page of the site.
+**11. variables** – These are simple (name, value) global variables that are used throughout the site, that might not make sense to each have their own table. There are currently 2 of these: 'DatabaseLastBackedUp' which is a timestamp of the last time the database was backed up, and 'SiteWarning' which is an optional string to be displayed in the Site Warning banner at the top of each page of the site.
  -	**Name [VARCHAR(30)] PK** – The variable's name.
  -	**Value [TEXT]** – The variable's value.
  

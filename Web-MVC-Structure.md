@@ -14,7 +14,7 @@ As with many web projects, this one follows a general MVC (Model, View, Controll
 The client has no real model, because currently, data is stored in associative arrays rather than well-defined objects.
 
 ## Client View
-All of the views can be found under the /client directory. Inside here are subdirectories for each page. Each page's view is contained inside the associated .php file as standard HTML with some AngularJS tags within. This HTML is always underneath the main PHP code within the file, so that it is clearly separated from server-side content. Only a tiny, tiny bit of PHP is included inside the HTML, in order to import shared html head content and the site banner, to load a JavaScript Disabled page warning if applicable, and to display a *Permission Denied* page if the user is not allowed to view the current page.
+All of the views can be found under the /client directory. Inside here are subdirectories for each page. Each page's view is contained inside the associated .php file as standard HTML with some AngularJS tags within. This HTML is always underneath the main PHP code within the file, so that it is clearly separated from server-side content. Only a tiny, tiny bit of PHP is included inside the HTML, in order to conditionally include initial code.
 
 ## Client Controller
 Each page has an associated controller, also within the /pages directory. These controllers are saved as JavaScript files. For example, *home.php* has another file named *home.js*. These files use AngularJS controllers embedded inside the HTML structures, so that it may interact with various AngularJS tags/directives.

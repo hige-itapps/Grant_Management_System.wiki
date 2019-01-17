@@ -6,7 +6,7 @@
 - [/tests/](#tests)
 - [/uploads/](#uploads)
 - [/vendor/](#vendor)
-- [other files and directories](#other-files)
+- [other files and directories](#other-files-and-directories)
 
 This page details each directory and file within the project, to a general degree.
 
